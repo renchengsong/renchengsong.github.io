@@ -123,6 +123,24 @@
     "needs_review": true
   },
   {
+    "id": "wang2026post",
+    "title": "A post-training quantization framework for EEG-based sleep stage classification",
+    "authors": "Wang, Y., C. Li, R. Song, Y. Wang, F. Wan, and X. Chen",
+    "venue": "Journal of Neural Engineering",
+    "year": 2026,
+    "detail": "",
+    "category": "fusion",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": false,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:ye4kPcJQO24C",
+    "scholar_id": "GH-rVCUAAAAJ:ye4kPcJQO24C",
+    "citations": 0,
+    "added": "2026-12-01",
+    "needs_review": true
+  },
+  {
     "id": "guo2026adaptive",
     "title": "Adaptive Kinematic Masking for Urban Human Activity Recognition Using UWB Radar: A Sim2Real Approach",
     "authors": "Guo, Yuchao., Naike. Du, Rencheng. Song, and Xiuzhu. Ye",
@@ -277,7 +295,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:bnK-pcrLprsC",
     "scholar_id": "GH-rVCUAAAAJ:bnK-pcrLprsC",
-    "citations": 17,
+    "citations": 21,
     "added": "2026-08-07"
   },
   {
@@ -328,6 +346,23 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:1qzjygNMrQYC",
     "scholar_id": "GH-rVCUAAAAJ:1qzjygNMrQYC",
+    "citations": 9,
+    "added": "2026-08-07"
+  },
+  {
+    "id": "anon2025video",
+    "title": "Video-based heart rate estimation with spectrogram signal quality ranking and fusion",
+    "authors": "",
+    "venue": "Biomedical Signal Processing and Control 100",
+    "year": 2025,
+    "detail": "107094: p. 2025",
+    "category": "vision",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": false,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:fQNAKQ3IYiAC",
+    "scholar_id": "GH-rVCUAAAAJ:fQNAKQ3IYiAC",
     "citations": 8,
     "added": "2026-08-07"
   },
@@ -349,23 +384,6 @@
     "added": "2026-08-07"
   },
   {
-    "id": "anon2025video",
-    "title": "Video-based heart rate estimation with spectrogram signal quality ranking and fusion",
-    "authors": "",
-    "venue": "Biomedical Signal Processing and Control 100",
-    "year": 2025,
-    "detail": "107094: p. 2025",
-    "category": "vision",
-    "category_source": "rule",
-    "corresponding": false,
-    "selected": false,
-    "pdf": null,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:fQNAKQ3IYiAC",
-    "scholar_id": "GH-rVCUAAAAJ:fQNAKQ3IYiAC",
-    "citations": 7,
-    "added": "2026-08-07"
-  },
-  {
     "id": "anon2025dynamic",
     "title": "Dynamic modeling and measurement uncertainty evaluation of the nonlinear piezoelectric impulse drive system with small samples",
     "authors": "",
@@ -379,7 +397,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:BrmTIyaxlBUC",
     "scholar_id": "GH-rVCUAAAAJ:BrmTIyaxlBUC",
-    "citations": 5,
+    "citations": 6,
     "added": "2026-08-07"
   },
   {
@@ -552,7 +570,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:738O_yMBCRsC",
     "scholar_id": "GH-rVCUAAAAJ:738O_yMBCRsC",
-    "citations": 34,
+    "citations": 38,
     "added": "2026-08-07",
     "needs_review": true
   },
@@ -570,7 +588,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:p2g8aNsByqUC",
     "scholar_id": "GH-rVCUAAAAJ:p2g8aNsByqUC",
-    "citations": 24,
+    "citations": 25,
     "added": "2026-08-07"
   },
   {
@@ -587,7 +605,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:vRqMK49ujn8C",
     "scholar_id": "GH-rVCUAAAAJ:vRqMK49ujn8C",
-    "citations": 20,
+    "citations": 22,
     "added": "2026-08-07"
   },
   {
@@ -696,6 +714,23 @@
     "added": "2026-08-07"
   },
   {
+    "id": "anon2024preserving",
+    "title": "Preserving shape details of pulse signals for video-based blood pressure estimation",
+    "authors": "",
+    "venue": "Biomedical Optics Express 15 (4), 2433-2450, 2024",
+    "year": 2024,
+    "detail": "",
+    "category": "vision",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": false,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:XiSMed-E-HIC",
+    "scholar_id": "GH-rVCUAAAAJ:XiSMed-E-HIC",
+    "citations": 7,
+    "added": "2026-08-07"
+  },
+  {
     "id": "anon2024feature",
     "title": "Feature Unlearning for EEG-Based Seizure Prediction",
     "authors": "",
@@ -713,23 +748,6 @@
     "added": "2026-08-07"
   },
   {
-    "id": "anon2024preserving",
-    "title": "Preserving shape details of pulse signals for video-based blood pressure estimation",
-    "authors": "",
-    "venue": "Biomedical Optics Express 15 (4), 2433-2450, 2024",
-    "year": 2024,
-    "detail": "",
-    "category": "vision",
-    "category_source": "rule",
-    "corresponding": false,
-    "selected": false,
-    "pdf": null,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:XiSMed-E-HIC",
-    "scholar_id": "GH-rVCUAAAAJ:XiSMed-E-HIC",
-    "citations": 5,
-    "added": "2026-08-07"
-  },
-  {
     "id": "anon2024video",
     "title": "Video-based deception detection via capsule network with channel-wise attention and supervised contrastive learning",
     "authors": "",
@@ -743,7 +761,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:LPZeul_q3PIC",
     "scholar_id": "GH-rVCUAAAAJ:LPZeul_q3PIC",
-    "citations": 3,
+    "citations": 4,
     "added": "2026-08-07"
   },
   {
@@ -865,7 +883,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:dfsIfKJdRG4C",
     "scholar_id": "GH-rVCUAAAAJ:dfsIfKJdRG4C",
-    "citations": 153,
+    "citations": 155,
     "added": "2026-08-06"
   },
   {
@@ -882,7 +900,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:D03iK_w7-QYC",
     "scholar_id": "GH-rVCUAAAAJ:D03iK_w7-QYC",
-    "citations": 82,
+    "citations": 83,
     "added": "2026-08-06"
   },
   {
@@ -899,7 +917,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:fPk4N6BV_jEC",
     "scholar_id": "GH-rVCUAAAAJ:fPk4N6BV_jEC",
-    "citations": 71,
+    "citations": 72,
     "added": "2026-08-06"
   },
   {
@@ -916,7 +934,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:CHSYGLWDkRkC",
     "scholar_id": "GH-rVCUAAAAJ:CHSYGLWDkRkC",
-    "citations": 49,
+    "citations": 52,
     "added": "2026-08-06"
   },
   {
@@ -933,7 +951,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:b0M2c_1WBrUC",
     "scholar_id": "GH-rVCUAAAAJ:b0M2c_1WBrUC",
-    "citations": 39,
+    "citations": 40,
     "added": "2026-08-06"
   },
   {
@@ -950,7 +968,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:OU6Ihb5iCvQC",
     "scholar_id": "GH-rVCUAAAAJ:OU6Ihb5iCvQC",
-    "citations": 28,
+    "citations": 29,
     "added": "2026-08-07"
   },
   {
@@ -967,7 +985,41 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:UxriW0iASnsC",
     "scholar_id": "GH-rVCUAAAAJ:UxriW0iASnsC",
-    "citations": 23,
+    "citations": 26,
+    "added": "2026-08-06"
+  },
+  {
+    "id": "song2023contact",
+    "title": "Non-contact human respiratory rate measurement based on two-level fusions of video and fmcw radar information",
+    "authors": "Song, R., C. Ren, J. Cheng, C. Li, and X. Yang",
+    "venue": "Measurement",
+    "year": 2023,
+    "detail": "p. 113604",
+    "category": "fusion",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": false,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:dshw04ExmUIC",
+    "scholar_id": "GH-rVCUAAAAJ:dshw04ExmUIC",
+    "citations": 22,
+    "added": "2026-08-06"
+  },
+  {
+    "id": "xu2023physically",
+    "title": "Physically Unrolling Network under Contraction Integral Equation for Limited-Aperture Inverse Scattering Problem",
+    "authors": "Xu, K., Z. Qian, R. Song, X. Ye, N. Xu, X.-M. Pan, P. Zhao, S. Chen, G. Wang, and W. Li",
+    "venue": "IEEE Transactions on Antennas and Propagation",
+    "year": 2023,
+    "detail": "",
+    "category": "em",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": true,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:nb7KW1ujOQ8C",
+    "scholar_id": "GH-rVCUAAAAJ:nb7KW1ujOQ8C",
+    "citations": 21,
     "added": "2026-08-06"
   },
   {
@@ -1008,40 +1060,6 @@
     "hidden_reason": "duplicate of: Push the Generalization Limitation of Learning Approaches by"
   },
   {
-    "id": "song2023contact",
-    "title": "Non-contact human respiratory rate measurement based on two-level fusions of video and fmcw radar information",
-    "authors": "Song, R., C. Ren, J. Cheng, C. Li, and X. Yang",
-    "venue": "Measurement",
-    "year": 2023,
-    "detail": "p. 113604",
-    "category": "fusion",
-    "category_source": "rule",
-    "corresponding": false,
-    "selected": false,
-    "pdf": null,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:dshw04ExmUIC",
-    "scholar_id": "GH-rVCUAAAAJ:dshw04ExmUIC",
-    "citations": 20,
-    "added": "2026-08-06"
-  },
-  {
-    "id": "xu2023physically",
-    "title": "Physically Unrolling Network under Contraction Integral Equation for Limited-Aperture Inverse Scattering Problem",
-    "authors": "Xu, K., Z. Qian, R. Song, X. Ye, N. Xu, X.-M. Pan, P. Zhao, S. Chen, G. Wang, and W. Li",
-    "venue": "IEEE Transactions on Antennas and Propagation",
-    "year": 2023,
-    "detail": "",
-    "category": "em",
-    "category_source": "rule",
-    "corresponding": false,
-    "selected": true,
-    "pdf": null,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:nb7KW1ujOQ8C",
-    "scholar_id": "GH-rVCUAAAAJ:nb7KW1ujOQ8C",
-    "citations": 20,
-    "added": "2026-08-06"
-  },
-  {
     "id": "mao2023online",
     "title": "Online Test-Time Adaptation for Patient-Independent Seizure Prediction",
     "authors": "Mao, T., C. Li, Y. Zhao, R. Song, and X. Chen",
@@ -1055,8 +1073,28 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:KxtntwgDAa4C",
     "scholar_id": "GH-rVCUAAAAJ:KxtntwgDAa4C",
-    "citations": 18,
+    "citations": 19,
     "added": "2026-08-06"
+  },
+  {
+    "id": "anon2023noncontact",
+    "title": "Noncontact blood pressure estimation using BP-related cardiovascular knowledge: An uncalibrated method based on consumer-level camera",
+    "authors": "",
+    "venue": "IEEE Transactions on Instrumentation and Measurement 72, 1-13, 2023",
+    "year": 2023,
+    "detail": "",
+    "category": "vision",
+    "category_source": "rule",
+    "corresponding": false,
+    "selected": false,
+    "pdf": null,
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:f2IySw72cVMC",
+    "scholar_id": "GH-rVCUAAAAJ:f2IySw72cVMC",
+    "citations": 18,
+    "added": "2026-08-07",
+    "needs_review": true,
+    "hidden": true,
+    "hidden_reason": "duplicate of: Non-contact blood pressure estimation using BP-related cardi"
   },
   {
     "id": "han2023contact",
@@ -1074,26 +1112,6 @@
     "scholar_id": "GH-rVCUAAAAJ:f2IySw72cVMC",
     "citations": 17,
     "added": "2026-08-06"
-  },
-  {
-    "id": "anon2023noncontact",
-    "title": "Noncontact blood pressure estimation using BP-related cardiovascular knowledge: An uncalibrated method based on consumer-level camera",
-    "authors": "",
-    "venue": "IEEE Transactions on Instrumentation and Measurement 72, 1-13, 2023",
-    "year": 2023,
-    "detail": "",
-    "category": "vision",
-    "category_source": "rule",
-    "corresponding": false,
-    "selected": false,
-    "pdf": null,
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:f2IySw72cVMC",
-    "scholar_id": "GH-rVCUAAAAJ:f2IySw72cVMC",
-    "citations": 17,
-    "added": "2026-08-07",
-    "needs_review": true,
-    "hidden": true,
-    "hidden_reason": "duplicate of: Non-contact blood pressure estimation using BP-related cardi"
   },
   {
     "id": "cheng2023motion",
@@ -1247,7 +1265,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:ZHo1McVdvXMC",
     "scholar_id": "GH-rVCUAAAAJ:ZHo1McVdvXMC",
-    "citations": 152,
+    "citations": 155,
     "added": "2026-08-06"
   },
   {
@@ -1264,7 +1282,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:g5m5HwL7SMYC",
     "scholar_id": "GH-rVCUAAAAJ:g5m5HwL7SMYC",
-    "citations": 109,
+    "citations": 110,
     "added": "2026-08-06"
   },
   {
@@ -1281,7 +1299,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:HoB7MX3m0LUC",
     "scholar_id": "GH-rVCUAAAAJ:HoB7MX3m0LUC",
-    "citations": 77,
+    "citations": 78,
     "added": "2026-08-06"
   },
   {
@@ -1298,7 +1316,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:zA6iFVUQeVQC",
     "scholar_id": "GH-rVCUAAAAJ:zA6iFVUQeVQC",
-    "citations": 73,
+    "citations": 74,
     "added": "2026-08-06"
   },
   {
@@ -1315,7 +1333,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:pqnbT2bcN3wC",
     "scholar_id": "GH-rVCUAAAAJ:pqnbT2bcN3wC",
-    "citations": 65,
+    "citations": 66,
     "added": "2026-08-06"
   },
   {
@@ -1369,7 +1387,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:ldfaerwXgEUC",
     "scholar_id": "GH-rVCUAAAAJ:ldfaerwXgEUC",
-    "citations": 34,
+    "citations": 35,
     "added": "2026-08-06"
   },
   {
@@ -1386,7 +1404,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:M05iB0D1s5AC",
     "scholar_id": "GH-rVCUAAAAJ:M05iB0D1s5AC",
-    "citations": 33,
+    "citations": 34,
     "added": "2026-08-06"
   },
   {
@@ -1454,7 +1472,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:4OULZ7Gr8RgC",
     "scholar_id": "GH-rVCUAAAAJ:4OULZ7Gr8RgC",
-    "citations": 19,
+    "citations": 20,
     "added": "2026-08-06"
   },
   {
@@ -1488,7 +1506,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:u_35RYKgDlwC",
     "scholar_id": "GH-rVCUAAAAJ:u_35RYKgDlwC",
-    "citations": 13,
+    "citations": 14,
     "added": "2026-08-06"
   },
   {
@@ -1582,7 +1600,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:iH-uZ7U-co4C",
     "scholar_id": "GH-rVCUAAAAJ:iH-uZ7U-co4C",
-    "citations": 323,
+    "citations": 328,
     "added": "2026-08-06"
   },
   {
@@ -1599,7 +1617,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:J_g5lzvAfSwC",
     "scholar_id": "GH-rVCUAAAAJ:J_g5lzvAfSwC",
-    "citations": 103,
+    "citations": 107,
     "added": "2026-08-06"
   },
   {
@@ -1616,7 +1634,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:NaGl4SEjCO4C",
     "scholar_id": "GH-rVCUAAAAJ:NaGl4SEjCO4C",
-    "citations": 91,
+    "citations": 94,
     "added": "2026-08-06"
   },
   {
@@ -1633,7 +1651,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:GnPB-g6toBAC",
     "scholar_id": "GH-rVCUAAAAJ:GnPB-g6toBAC",
-    "citations": 69,
+    "citations": 71,
     "added": "2026-08-06"
   },
   {
@@ -1650,7 +1668,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:BqipwSGYUEgC",
     "scholar_id": "GH-rVCUAAAAJ:BqipwSGYUEgC",
-    "citations": 57,
+    "citations": 58,
     "added": "2026-08-06"
   },
   {
@@ -1794,7 +1812,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:JV2RwH3_ST0C",
     "scholar_id": "GH-rVCUAAAAJ:JV2RwH3_ST0C",
-    "citations": 746,
+    "citations": 761,
     "added": "2026-08-06"
   },
   {
@@ -1845,7 +1863,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:4JMBOYKVnBMC",
     "scholar_id": "GH-rVCUAAAAJ:4JMBOYKVnBMC",
-    "citations": 168,
+    "citations": 169,
     "added": "2026-08-06"
   },
   {
@@ -1862,7 +1880,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:blknAaTinKkC",
     "scholar_id": "GH-rVCUAAAAJ:blknAaTinKkC",
-    "citations": 141,
+    "citations": 143,
     "added": "2026-08-06"
   },
   {
@@ -1879,7 +1897,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:HDshCWvjkbEC",
     "scholar_id": "GH-rVCUAAAAJ:HDshCWvjkbEC",
-    "citations": 116,
+    "citations": 118,
     "added": "2026-08-06"
   },
   {
@@ -1913,7 +1931,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:M3NEmzRMIkIC",
     "scholar_id": "GH-rVCUAAAAJ:M3NEmzRMIkIC",
-    "citations": 77,
+    "citations": 78,
     "added": "2026-08-06",
     "needs_review": true
   },
@@ -2301,7 +2319,7 @@
     "pdf": null,
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GH-rVCUAAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=GH-rVCUAAAAJ:aqlVkmm33-oC",
     "scholar_id": "GH-rVCUAAAAJ:aqlVkmm33-oC",
-    "citations": 7,
+    "citations": 6,
     "added": "2026-08-06"
   },
   {
