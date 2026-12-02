@@ -83,6 +83,9 @@ teaching:
     period: "2022–present"
 
 news:
+  - date: "2026-12"
+    text: "One new paper published in Journal of Neural Engineering."
+    auto: true
   - date: "2026-11"
     text: "One new paper published in Cyborg and Bionic Systems."
     auto: true
